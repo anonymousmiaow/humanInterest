@@ -1,0 +1,226 @@
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 4vw, 2.5rem) 4rem;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: #5d6b7a;
+  margin-bottom: 0.25rem;
+}
+
+.lede {
+  color: #54606f;
+  max-width: 720px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 20px 45px rgba(15, 35, 95, 0.08);
+}
+
+.centered {
+  text-align: center;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #5d6b7a;
+  margin-bottom: 0.4rem;
+}
+
+.toggle-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.toggle-group button {
+  border: 1px solid #cfd6e4;
+  border-radius: 999px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  background: #f5f7fb;
+  color: #1f2a37;
+  transition: all 0.2s ease;
+}
+
+.toggle-group button.selected {
+  background: #1d5cf5;
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 8px 16px rgba(29, 92, 245, 0.3);
+}
+
+.contribution-value {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.value-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.value-header h3 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.helper {
+  color: #4b5565;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.helper.small {
+  font-size: 0.85rem;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #1d5cf5;
+  height: 4px;
+}
+
+.input-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.input-row input {
+  flex: 0 0 140px;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cfd6e4;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.actions button {
+  flex: 1;
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 600;
+}
+
+button.primary {
+  background: #1d5cf5;
+  color: #fff;
+}
+
+button.primary:disabled {
+  background: #d4dcf2;
+  color: #6c7791;
+  cursor: not-allowed;
+}
+
+button.tertiary {
+  background: transparent;
+  border-color: #cfd6e4;
+  color: #1f2a37;
+}
+
+.data-card dl {
+  margin: 0;
+}
+
+.data-card dl div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.data-card dt {
+  color: #54606f;
+}
+
+.data-card dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.projection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.delta {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.delta.positive {
+  color: #0a8a55;
+}
+
+.delta.negative {
+  color: #c62828;
+}
+
+.status-chip {
+  background: #f5c150;
+  color: #5b3d00;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.status-chip.success {
+  background: #0a8a55;
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .actions {
+    flex-direction: column;
+  }
+
+  .input-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .app-shell {
+    padding: 1.5rem 1rem 3rem;
+  }
+}

@@ -1,0 +1,29 @@
+# Node / npm
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs
+*.log
+
+# Build outputs
+dist
+build
+coverage
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# TypeScript artifacts
+*.tsbuildinfo

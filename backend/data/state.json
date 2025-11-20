@@ -1,0 +1,11 @@
+{
+  "contributionType": "percentage",
+  "value": 33,
+  "annualSalary": 125000,
+  "payPeriodsPerYear": 26,
+  "age": 30,
+  "retirementAge": 65,
+  "assumedReturnRate": 0.05,
+  "ytdContribution": 12500,
+  "lastUpdated": "2025-11-20T07:25:12.827Z"
+}
