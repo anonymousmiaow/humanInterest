@@ -10,39 +10,56 @@ This take-home delivers a small full-stack app that lets a participant review an
 └── frontend  # Vite + React single-page app
 ```
 
-## Prerequisites
+## Quick start
 
-- Node.js 18+
-- npm 9+ (comes with Node)
+1. **Install prerequisites**
+   - [Node.js 18+](https://nodejs.org/en/download) (includes npm 9+)
+   - macOS/Linux/WSL users: no additional tooling required.
 
-## Running the app locally
+2. **Download the project**
+   - Option A: `git clone https://github.com/anonymousmiaow/humanInterest "Human Interest"`
+   - Option B: download the ZIP from your email/ATS portal, unzip to `/Users/<you>/Human Interest`.
 
-### 1. Backend API
+3. **Install dependencies**
+   - Backend:  
+     ```bash
+     cd "/Users/<you>/Human Interest/backend"
+     npm install
+     ```
+   - Frontend:  
+     ```bash
+     cd "/Users/<you>/Human Interest/frontend"
+     npm install
+     ```
 
-```bash
-cd "/Users/susiexu/Human Interest/backend"
-npm install
-npm run dev
-```
+4. **Configure environment variables (optional)**
+   - `cd "/Users/<you>/Human Interest/frontend"`
+   - `cp .env.example .env`
+   - Update `VITE_API_BASE_URL` if your backend runs on a non-default port.
 
-The API starts on `http://localhost:4000`. It exposes:
+5. **Run both services**
+   - **Backend API**
+     ```bash
+     cd "/Users/<you>/Human Interest/backend"
+     npm run dev
+     ```
+     - Starts on `http://localhost:4000`
+     - Endpoints:
+       - `GET /api/contribution`
+       - `POST /api/contribution`
+       - `GET /health`
+     - Data persists to `backend/data/state.json` (acts like a mini database).
 
-- `GET /api/contribution` – returns the persisted contribution, mock salary data, limits, and projected retirement balance.
-- `POST /api/contribution` – validates and stores the user's latest selection.
-- `GET /health` – lightweight readiness probe.
+   - **Frontend app**
+     ```bash
+     cd "/Users/<you>/Human Interest/frontend"
+     npm run dev
+     ```
+     - Visit `http://localhost:5173` in your browser.
+     - The Vite dev server proxies API calls directly to `http://localhost:4000`.
 
-Configuration lives in `data/state.json`; updates persist to this file to mimic database storage.
-
-### 2. Frontend
-
-```bash
-cd "/Users/susiexu/Human Interest/frontend"
-cp .env.example .env # optional (defaults match backend port)
-npm install
-npm run dev
-```
-
-The Vite dev server runs on `http://localhost:5173` and proxies API calls directly to `http://localhost:4000`.
+6. **Shut down**
+   - Press `Ctrl+C` in each terminal when finished.
 
 ### Production-style build checks
 
